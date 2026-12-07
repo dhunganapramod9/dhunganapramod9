@@ -4,7 +4,7 @@
 
 
 
-💼 cs student @ queens college | 3x software engineering intern  
+💼 3x software engineering intern  
 🏆 3x hackathon winner | 🔬 research assistant @ queens college  
 💻 currently building ai + full stack systems  
 🔎 primarily into backend engineering, ai, and dev tooling  
